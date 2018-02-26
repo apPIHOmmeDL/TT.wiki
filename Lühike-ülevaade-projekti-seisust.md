@@ -4,7 +4,7 @@
 Parasjagu on arenduses frontendi ja backendi ühendamine. 
 
 
-Itellij ja Githubi ühendamisega oli palju probleeme aga nüüd on need tööle saadud.
+Intellij ja Githubi ühendamisega oli palju probleeme aga nüüd on need tööle saadud.
 Õppevideod tunduvad poolikud ja kõik on Linuxi käsklustega (eelistaks ikkagi Windowsit). 
 Kui kursuse sisu oleks hoomatavam, ei tekiks küsimusi "ma ei saa aru, millest ma ei saa aru."
 
