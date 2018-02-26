@@ -1,0 +1,1 @@
++ siin veel  tekkinud probleemid, sh kas on valdkondi, kus vajame abi
