@@ -7,13 +7,13 @@ Kasutaja soovib kommenteerida kindlat õppejõudu. Seda õppejõudu veel lehekü
 * Luua andmebaasi tabel Õppejõud **1**
 * Siduda õppejõu klass õppejõu andmetabeliga **1**
 * Siduda õppejõudude UI olemasolevate asjadega 
-* Õppejõudude lisamine **3**
-* Kuvamine **2**
+  1. Õppejõudude lisamine **3**
+  2. Kuvamine **2**
 
 
  Tulevikus****
 * Luua klass kommentaaride jaoks **0.5**
 * Luua andmebaasi tabel Kommentaar **0.5**
 * Siduda kommentaarid UI-ga
-* Kommentaari lisamine **2** 
-* Kommantaaride kuvamine **1**
+  1. Kommentaari lisamine **2** 
+  2. Kommantaaride kuvamine **1**
