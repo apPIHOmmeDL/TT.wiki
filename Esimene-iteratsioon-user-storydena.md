@@ -10,7 +10,8 @@ Kasutaja soovib kommenteerida kindlat õppejõudu. Seda õppejõudu veel lehekü
 * Õppejõudude lisamine 3
 * Kuvamine 2
 
-* Tulevikus****
+
+ Tulevikus****
 * Luua klass kommentaaride jaoks 0.5
 * Luua andmebaasi tabel Kommentaar 0.5
 * Siduda kommentaarid UI-ga
