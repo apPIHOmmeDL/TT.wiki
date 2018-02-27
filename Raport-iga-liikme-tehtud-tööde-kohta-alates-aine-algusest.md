@@ -1,6 +1,6 @@
 * Anne: Arenduskeskkonna seadistamine, mock up’de loomine HTML’is ( index.html, searchP.html, NotFound.html, addComment.html).
 
-* Martin
+* Martin: Arenduskeskkonna seadistamine, mock up’de loomine HTML’is (professorite ja ainete vaated).
 
 * Aliide
 
