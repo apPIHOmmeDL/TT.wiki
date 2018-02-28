@@ -11,6 +11,6 @@ Tänapäeval ei võida tehnoloogiamaailmas suuremad, vaid need, kes on kiiremad.
 Traditsioonilises juhtimises ütlevad juhid töötajatele, kuidas tööd teha. Kui vaheame rollid nii, et juhid kuulavad arendajaid, saame paremini teada, mis tegevusi on vaja teha ning pakkuda ideid parandamiseks. Motoks on "leia head inimesed ning lase neil enda tööd teha".
 
 ### Näe tervikut
-Vead tarkvaras kipuvad arenduse ajal kuhjuma. Kui suuremad ülesanded jagada väikesteks ning standardiseerida erinevad arenduse etapid, on lihtsam vigade algpõhjuseid leida ning kõrvaldada. Mida rohkem on erinevaid tegevusi, seda olulisem on meeskonnavaheline suhtlus ning olukord, kus kõik teavad, mida tehakse.
+Vead tarkvaras kipuvad arenduse ajal kuhjuma. Kui suuremad ülesanded jagada väikesteks ning standardiseerida kõik arenduse etapid, on lihtne vigade algpõhjuseid leida ning neid kõrvaldada. Mida rohkem on erinevaid tegevusi, seda olulisem on meeskonnavaheline suhtlus ning olukord, kus kõik teavad, mida tehakse.
 
 
