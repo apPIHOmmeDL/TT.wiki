@@ -1,5 +1,5 @@
 ###  Ära tooda prügi
-Kõik, mis ei lisa väärtust, on prügi, näiteks osaliselt tehtud töö või mittehädavajalikud protsessid ja omadused. Selleks, et mitte toota prügi, on tähtis teada, kuidas seda ära tunda. Kui mingi tegevus on võimalik vahele jätta või lõpptulemuse saab saavutada ilma selleta, on tegemist prügiga.
+Kõik, mis ei lisa väärtust, on prügi: näiteks osaliselt tehtud töö või mittehädavajalikud protsessid ning omadused. Selleks, et mitte toota prügi, on tähtis teada, kuidas seda ära tunda. Kui mingi tegevus on võimalik vahele jätta või lõpptulemuse saab saavutada ilma selleta, on tegemist prügiga.
 
 ### Võimenda õppimist
 Tarkvaraarendus on pidev õppimise protsess. Õppimise protsessi kiirendavad lühikesed iteratsioonitsüklid, millest igaüks lõpeb koodi refaktoorimise ning testimisega. Pidev tagasiside kliendi poolt loob võimaluse edasise arenduse probleemide kiiremaks avastamiseks ning lahenduseks. 
@@ -11,6 +11,6 @@ Tänapäeval ei võida tehnoloogiamaailmas suuremad, vaid need, kes on kiiremad.
 Traditsioonilises juhtimises ütlevad juhid töötajatele, kuidas tööd teha. Kui vaheame rollid nii, et juhid kuulavad arendajaid, saame paremini teada, mis tegevusi on vaja teha ning pakkuda ideid parandamiseks. Motoks on "leia head inimesed ning lase neil enda tööd teha".
 
 ### Näe tervikut
-Vead tarkvaras kipuvad arenduse ajal kuhjuma. Kui suuremad ülesanded jagada väikesteks ning standardiseerida erinevad arenduse etapid, on võimalik vigade algpõhjuseid võimalik leida ning kõrvaldada. Mida rohkem on erinevaid tegevusi, seda olulisem on meeskonnavaheline suhtlus ning olukord, kus kõik teavad, mida tehakse.
+Vead tarkvaras kipuvad arenduse ajal kuhjuma. Kui suuremad ülesanded jagada väikesteks ning standardiseerida erinevad arenduse etapid, on lihtsam vigade algpõhjuseid leida ning kõrvaldada. Mida rohkem on erinevaid tegevusi, seda olulisem on meeskonnavaheline suhtlus ning olukord, kus kõik teavad, mida tehakse.
 
 
