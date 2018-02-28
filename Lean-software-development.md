@@ -1,5 +1,5 @@
 ###  Ära tooda prügi
-Kõik, mis ei lisa väärtust, on prügi; sinna hulka kuuluvad näiteks osaliselt tehtud töövõi mittehädavajalikud protsessid ja omadused. Selleks, et mitte toota prügi, on esmatähtis õppida seda ära tundma. Kui mingi tegevus on võimalik vahele jätta, või on lõpptulemus võimalik saavutada ilma selleta, on tegemist prügiga.
+Kõik, mis ei lisa väärtust, on prügi; sinna hulka kuuluvad näiteks osaliselt tehtud töö või mittehädavajalikud protsessid ja omadused. Selleks, et mitte toota prügi, on esmatähtis teada, kuidas seda ära tunda. Kui mingi tegevus on võimalik vahele jätta või lõpptulemuse saab saavutada ilma selleta, on tegemist prügiga.
 
 ### Võimenda õppimist
 Tarkvaraarendus on pidev õppimise protsess. Õppimise protsessi kiirendavad lühikesed iteratsioonitsüklid, millest igaüks lõpeb koodi refaktoorimise ning testimisega. Pidev tagasiside kliendi poolt loob võimaluse edasise arenduse probleemide kiiremaks avastamiseks ning lahenduseks. 
