@@ -8,9 +8,9 @@ Tarkvaraarendus on pidev õppimise protsess. Õppimise protsessi kiirendavad lü
 Tänapäeval ei võida tehnoloogiamaailmas suuremad, vaid need, kes on kiiremad. Mida varem toode valmis saab, seda varem on võimalik järgmise iteratsiooniga edasi minna. Mida lühemad iteratsioonid, seda paremini toimib nii meeskonna suhtlemine kui õpiprotsess. 
 
 ### Anna otsustusõigus meeskonnale
-Traditsiooniliselt on toimunud juhtimine, kus juhid ütlevad töötajatele, kuidas tööd teha. Kui rollid vahetada nii, et juhid kuulavad arendajaid, et paremini seletada mis tegevusi on vaja teha ning pakkuda ideid parandamiseks. Motoks on "leia head inimesed ning lase neil enda tööd teha".
+Traditsioonilises juhtimises ütlevad juhid töötajatele, kuidas tööd teha. Kui vaheame rollid nii, et juhid kuulavad arendajaid, saame paremini teada, mis tegevusi on vaja teha ning pakkuda ideid parandamiseks. Motoks on "leia head inimesed ning lase neil enda tööd teha".
 
 ### Näe tervikut
-Tarkvara vead kipuvad arenduse ajal kuhjuma. Kui suuremad ülesanded jagada väikesteks ning standardiseerida erinevad arenduse etapid, on võimalik vigade algpõhjuseid võimalik leida ning kõrvaldada. Mida rohkem on erinevaid tegevusi, seda olulisem on meeskonnavaheline suhtlus ning olukord, kus kõik teavad, mida tehakse.
+Vead tarkvaras kipuvad arenduse ajal kuhjuma. Kui suuremad ülesanded jagada väikesteks ning standardiseerida erinevad arenduse etapid, on võimalik vigade algpõhjuseid võimalik leida ning kõrvaldada. Mida rohkem on erinevaid tegevusi, seda olulisem on meeskonnavaheline suhtlus ning olukord, kus kõik teavad, mida tehakse.
 
 
