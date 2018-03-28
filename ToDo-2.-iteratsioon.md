@@ -6,8 +6,10 @@
 * Kuvamine (küsi backendist) 2 - Aliide
 * Luua klass kommentaaride jaoks 0.5 Martin
 * Luua andmebaasi tabel Kommentaar 0.5 Martin
-* Kommentaaride lehekülg (1 õppejõud+kommentaarid) Aliide
-* Kommentaari lisamine 2 Aliide
+* Õppejõudude lisamine frontendis eraldi tõsta õppeaine lisamisest Aliide/Anne (alguses üks olemas ikka)
+* Õppeaine lisamise frontend Aliide/Anne
+* Kommentaaride lehekülg (õppejõud+aine+kommentaar)
+* Kommentaari lisamine 2 
 * Kommantaaride kuvamine 1 Anne
 * Navigatsiooniriba Anne
 * Algsed vaated Anne
