@@ -6,6 +6,7 @@
 * Kuvamine (küsi backendist) 2 - Aliide
 * Luua klass kommentaaride jaoks 0.5 Martin
 * Luua andmebaasi tabel Kommentaar 0.5 Martin
+* Submit vajutades automaatne refresh lehele 
 * Õppejõudude lisamine frontendis eraldi tõsta õppeaine lisamisest Aliide/Anne (alguses üks olemas ikka)
 * Õppeaine lisamise frontend Aliide/Anne
 * Kommentaaride lehekülg (õppejõud+aine+kommentaar)
