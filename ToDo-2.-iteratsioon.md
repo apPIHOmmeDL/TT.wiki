@@ -15,4 +15,3 @@
 * Navigatsiooniriba Anne
 * Algsed vaated Anne
 * Kasutajaliidese disain Aliide
-* kommentaaride lisamise piiramine Aliide
