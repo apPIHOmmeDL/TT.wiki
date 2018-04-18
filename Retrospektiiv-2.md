@@ -16,6 +16,7 @@
 * Sagedasem Trello kasutus.
 * Oma tegevuse parem dokumenteerimine.
 * Põhjalikum refaktoorimine enne iteratsiooni kaitsmist.
+* Suurem tähelepanu testidele (integratsioonitestid ja regressioonitestid)
 
 **Less:**
 * Alustasime  testimisega liiga hilja. Järgmises iteratsioonis võtame selle varem töösse.
