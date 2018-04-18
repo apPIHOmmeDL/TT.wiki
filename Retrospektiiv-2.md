@@ -2,7 +2,7 @@
 
 **Start:**
 * Ülesannete jagamisel kohe esialgne tähtaeg järgi.
-* Alustame töö tegemist kohe pärast eelmist iteratsiooni lõppu, ei lase __flow’l langeda.
+* Alustame töö tegemist kohe pärast eelmist iteratsiooni lõppu, ei lase _flow_’l langeda.
 
 **Keep:**
 * Kindel plaan ja ajakava.
