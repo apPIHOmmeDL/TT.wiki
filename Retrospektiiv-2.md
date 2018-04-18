@@ -4,7 +4,7 @@
 * Ülesannete jagamisel kohe esialgne tähtaeg järgi.
 * Alustame töö tegemist kohe pärast eelmist iteratsiooni lõppu, ei lase flow’l langeda.
 
-**Keep: **
+**Keep:**
 * Kindel plaan ja ajakava.
 * Kindel tööjaotus
 * Koosolekud toimusid regulaarselt ja kõik olid kohal.
