@@ -5,7 +5,7 @@
 * Otsing üle 3 tabeli (backend)- Martin
 * Otsing üle 3 tabeli (frontend)- Anne
 * Sisselogimine 
-* koolide valimine (scholiid)
+* koolide valimine (schoolId)
 * Esileht korda
 * kõrgeimate reitingutega professorite ja õppeainete arvutamine ning kuvamine - Aliide
 * Nupud tööle pealehel
