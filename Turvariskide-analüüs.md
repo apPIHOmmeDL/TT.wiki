@@ -7,3 +7,6 @@ JPA võtab kogu URL ja kontrollib seda kui id'd.
 Kuna sellise id'ga ei ole meil andmebaasis midagi, siis süsteem ei kuva midagi.
 
 Fronendis kasutame Skeleton frameworki, mis võib ka olla turvariskiks aga kuna see on nii populaarne siis ilmselt on see turvarisk minimaalne.
+
+Me ei kasuta tundmatuid kolmanda osapoolte tarkvara.
+Gitil on automaatne kontroll ja saadab kohe teavituse kui on tekkinud turvarisk.
