@@ -1,4 +1,4 @@
-Antud projekt on loodud Tarkvaratehnika kursuse raames ja on mõeldud tudengitele, aitamaks valida endale sobivaid õppejõude ja õppeained. Selleks on kasutajal võimalik hinnata konkreetseid aineid, mida õppejõud õpetab ning neid kommenteerida. Hindamissüsteem on binaarne (meeldib / ei meeldi).
+Antud toode on loodud Tarkvaratehnika kursuse raames ja on mõeldud tudengitele, aitamaks valida endale sobivaid õppejõude ja õppeained. Selleks on kasutajal võimalik hinnata konkreetseid aineid, mida õppejõud õpetab ning neid kommenteerida. Hindamissüsteem on binaarne (meeldib / ei meeldi).
 
 Pealehel näeb hinnatumaid õppejõude ja parimaid õppeaineid. Hinnatuim tähendab seda, et antud professorit on enim hinnatud (vahet pole, kas positiivselt või negatiivselt). Parim õppeaine selgub positiivsete ja negatiivsete hinnete suhtest.
 
